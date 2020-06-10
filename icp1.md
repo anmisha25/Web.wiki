@@ -6,6 +6,8 @@ I already have an account
 3.create a repository in remote github
 
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/create%20repository.PNG)
+4.creating source and documentation folders
+![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/s%20and%20d%20files.PNG)
 
 
 
