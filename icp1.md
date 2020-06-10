@@ -15,6 +15,7 @@ https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/document.PNG
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/fork.PNG)
 7. create a issue in the github
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/issue.PNG)
+![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/issue11.PNG)
 
 
 
