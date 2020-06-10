@@ -17,7 +17,7 @@ https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/document.PNG
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/issue.PNG)
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/issue11.PNG)
 8. create a pull in github
-https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/pull.PNG
+![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/pull.PNG)
 
 
 
