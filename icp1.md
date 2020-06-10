@@ -11,6 +11,8 @@ I already have an account
 https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/document.PNG
 5. create a branch in remote github
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/branch.PNG)
+6. create a fork
+![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/fork.PNG)
 
 
 
