@@ -9,6 +9,8 @@ I already have an account
 4.creating source and documentation folders
 ![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/s%20and%20d%20files.PNG)
 https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/document.PNG
+5. create a branch in remote github
+![](https://github.com/anmisha25/Web/blob/master/web/icp1/documentation/branch.PNG)
 
 
 
