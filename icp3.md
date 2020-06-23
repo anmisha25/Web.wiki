@@ -6,3 +6,5 @@ first i have created a prompt asking for the confirmation whether the user is re
 ![](https://github.com/anmisha25/Web/blob/master/icp3/Screenshot%20(181).png)
 if we enter yes then the game starts as follows.
 ![](https://github.com/anmisha25/Web/blob/master/icp3/Screenshot%20(182).png)
+now the code runs according to the  user choice and computer choice and we get the output as follows.
+![](https://github.com/anmisha25/Web/blob/master/icp3/Screenshot%20(183).png)
