@@ -1,4 +1,5 @@
-The first task is to prepare a to-do planner using angular.the code is as follows.
+The first task is to prepare a to-do planner using angular.The code is as follows.
+![](https://github.com/anmisha25/Web/blob/master/Screenshot%20(195).png)
 The output of the code is as follows.
 ![](https://github.com/anmisha25/Web/blob/master/Screenshot%20(192).png)
 The second task is to create a countdown timer.
